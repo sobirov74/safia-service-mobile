@@ -91,7 +91,7 @@ export default {
       versionCode: process.env.EXPO_PUBLIC_APP_VERSION_CODE,
       config: {
         googleMaps: {
-          apiKey: "AIzaSyBWenTB5P36G2a6cMg77BnusIifPw89WjE",
+          apiKey: process.env.GOOGLE_MAPS_API_KEY,
         },
       },
     },
